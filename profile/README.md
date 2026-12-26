@@ -58,14 +58,13 @@ A minimalist, self-hosted, open-source, and agent-native productivity ecosystem.
 
 ```mermaid
 flowchart LR
-    A["User / AI Agents"] --> B["Klui App (OIDC SSO)"]
-    A --> C["MCP (/api/mcp)"]
-    B --> D["Klui Board"]
-    B --> E["Klui Todo"]
-    C --> D
-    C --> E
-    D --> F["PostgreSQL"]
-    E --> F
+    U["Users"] --> SSO["Klui App (OIDC SSO)"]
+    SSO --> B["Klui Board"]
+    SSO --> T["Klui Todo"]
+    AI["AI Agents"] -->|"Scoped key"| BM["Board /api/mcp"] --> B
+    AI -->|"Scoped key"| TM["Todo /api/mcp"] --> T
+    B --> PG["PostgreSQL"]
+    T --> PG
 ```
 
 TanStack Start · Next.js · React · TypeScript · Tailwind CSS v4 · Drizzle ORM · PostgreSQL · Better Auth · MCP SDK · Docker Compose

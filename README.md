@@ -14,7 +14,7 @@ A minimalist, self-hosted, open-source, and agent-native workspace.
 
 [![klui.fr](https://img.shields.io/badge/klui.fr-%2309090b?style=flat-square)](https://klui.fr)
 [![Docker Compose](https://img.shields.io/badge/Docker%20Compose-%2309090b?style=flat-square)](https://klui.fr)
-[![OIDC SSO](https://img.shields.io/badge/OIDC%20SSO-%2309090b?style=flat-square)](https://klui.fr)
+[![OIDC SSO](https://img.shields.io/badge/OIDC%20SSO-%2309090b?style=flat-square)](https://app.klui.fr)
 [![MCP Native](https://img.shields.io/badge/MCP%20Native-%2309090b?style=flat-square)](https://klui.fr)
 
 </div>
@@ -23,9 +23,9 @@ A minimalist, self-hosted, open-source, and agent-native workspace.
 
 ## Core Apps
 
-- **Klui App** ([app.klui.fr](https://app.klui.fr)) — Unified OIDC authentication & portal.
-- **Klui Board** ([board.klui.fr](https://board.klui.fr)) — Real-time minimalist Kanban with its own MCP server.
-- **Klui Todo** ([todo.klui.fr](https://todo.klui.fr)) — Daily todo & weekly agenda with its own MCP server.
+- **Klui App** ([app.klui.fr](https://app.klui.fr) · [repo](https://github.com/kluii/App)) — Unified OIDC authentication & portal.
+- **Klui Board** ([board.klui.fr](https://board.klui.fr) · [repo](https://github.com/kluii/Board)) — Real-time minimalist Kanban with its own MCP server.
+- **Klui Todo** ([todo.klui.fr](https://todo.klui.fr) · [repo](https://github.com/kluii/Todo)) — Daily todo & weekly agenda with its own MCP server.
 
 ---
 
@@ -46,6 +46,6 @@ TanStack Start · Next.js · React · TypeScript · Tailwind CSS v4 · Drizzle O
 
 <div align="center">
 
-[klui.fr](https://klui.fr) · [app.klui.fr](https://app.klui.fr) · [klui@wyliam.fr](mailto:klui@wyliam.fr) · France
+[klui.fr](https://klui.fr) · [app.klui.fr](https://app.klui.fr) · [Design Kit](https://github.com/kluii/Design-kit) · [klui@wyliam.fr](mailto:klui@wyliam.fr) · France
 
 </div>

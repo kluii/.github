@@ -2,12 +2,6 @@
 
 [![Klui — Your server, your data, your applications](../assets/banner.png)](https://klui.fr)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/klui-white.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/klui-dark.svg" />
-  <img src="../assets/klui-dark.svg" alt="Klui" width="110" />
-</picture>
-
 ## Your server, your data, your applications.
 
 A minimalist, self-hosted, open-source, and agent-native workspace.
